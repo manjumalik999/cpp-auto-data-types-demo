@@ -1,0 +1,18 @@
+#include <iostream>
+using namespace std;
+int main(){
+
+    auto name = "Manju";
+    auto age = 18;
+    auto grade = 'A';
+    auto expences = 500.000;
+    auto sheisright = true ;
+
+    cout << "Name = " << name << endl;
+    cout << "Age = " << age << endl;
+    cout << "Grade = " << grade << endl;
+    cout << "Expences = " << expences << endl;
+    cout << "She is right = " << sheisright << endl;
+
+    return 0;
+}
